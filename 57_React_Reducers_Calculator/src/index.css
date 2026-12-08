@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: linear-gradient(135deg, #1e293b, #0f172a); color: #f8fafc; min-height: 100vh; }
+.page { display: flex; gap: 24px; justify-content: center; align-items: flex-start; padding: 40px 16px; flex-wrap: wrap; }
+
+.calculator { width: 340px; background: #1f2937; border-radius: 20px; padding: 18px; box-shadow: 0 20px 50px rgba(0, 0, 0, .45); }
+
+.display { background: #111827; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; text-align: right; }
+.display__top { display: flex; justify-content: space-between; min-height: 20px; color: #94a3b8; font-size: 14px; }
+.display__memory { color: #38bdf8; font-weight: 700; }
+.display__value { font-size: 40px; font-weight: 300; margin-top: 6px; overflow-x: auto; white-space: nowrap; }
+.display__value--medium { font-size: 30px; }
+.display__value--small { font-size: 22px; }
+.display__value--error { color: #f87171; font-size: 26px; }
+
+.keypad { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.key { height: 54px; border: 0; border-radius: 12px; font-size: 20px; cursor: pointer; color: #f8fafc; transition: transform .05s, filter .15s; }
+.key:hover { filter: brightness(1.15); }
+.key:active { transform: scale(.96); }
+.key--digit { background: #374151; }
+.key--function { background: #4b5563; font-size: 17px; }
+.key--memory { background: transparent; color: #93c5fd; font-size: 15px; height: 36px; }
+.key--operator { background: #f59e0b; font-size: 24px; }
+.key--active { background: #fde68a; color: #92400e; }
+.key--equals { background: #10b981; font-size: 24px; }
+
+.history { width: 260px; background: rgba(31, 41, 55, .7); border-radius: 20px; padding: 18px; }
+.history h2 { margin: 0 0 12px; font-size: 18px; }
+.history ul { list-style: none; margin: 0; padding: 0; }
+.history li { display: flex; flex-direction: column; align-items: flex-end; padding: 8px 0; border-bottom: 1px solid #374151; }
+.history__expression { color: #94a3b8; font-size: 13px; }
+.history__result { font-size: 20px; }
+.history__empty { color: #94a3b8; }

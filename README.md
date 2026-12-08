@@ -30,6 +30,24 @@
 | 07.03.2026 | React - HTTP. useEffect (пагінація) | [38_React_Pagination_Rivne](38_React_Pagination_Rivne) |
 | 21.03.2026 | React - Context API (у файлі завдання — C++ vector) | [40_CPP_Vector_Railway](40_CPP_Vector_Railway) |
 | 28.03.2026 | Context API (кошик) | [39_React_Context_Shop](39_React_Context_Shop) |
+| 04.04.2026 | React - Reducers (калькулятор) | [57_React_Reducers_Calculator](57_React_Reducers_Calculator) |
+| 18.04.2026 | React Exam (менеджер задач) | [58_React_Exam_TaskManager](58_React_Exam_TaskManager) |
+| 25.04.2026 | Intro to System Programming. Processes | [41_SP_Processes_TaskManager](41_SP_Processes_TaskManager) |
+| 02.05.2026 | Threads | [42_SP_Threads](42_SP_Threads) |
+| 09.05.2026 | Thread Synchronization | [43_SP_Thread_Sync](43_SP_Thread_Sync) |
+| 16.05.2026 | Tasks | [44_SP_Tasks](44_SP_Tasks) |
+| 23.05.2026 | Async Await (копіювання файлу) | [45_SP_Async_FileCopy](45_SP_Async_FileCopy) |
+| 30.05.2026 | Async await. Exam (пошук слова у файлах) | [46_SP_Exam_WordFinder](46_SP_Exam_WordFinder) |
+| 06.06.2026 | NP сокети, TCP | [47_NP_Sockets](47_NP_Sockets) |
+| 13.06.2026 | C# collections | [48_CS_Generics_Collections](48_CS_Generics_Collections) |
+| 13.06.2026 | NP TCP (генератор цитат) | [49_NP_TCP_Quotes](49_NP_TCP_Quotes) |
+| 20.06.2026 | NP UDP (камінь-ножиці-папір) | [50_NP_UDP_RockPaperScissors](50_NP_UDP_RockPaperScissors) |
+| 27.06.2026 | NP http (Star Wars API) | [51_NP_HTTP_SWAPI](51_NP_HTTP_SWAPI) |
+| 04.07.2026 | NP SMTP (у файлі — екзамен C#: «Словники») | [52_CS_Exam_Dictionaries](52_CS_Exam_Dictionaries) |
+| 03.10.2026 | ASP.NET API - middleware / логування | [53_API_Middleware](53_API_Middleware) |
+| 10.10.2026 | ASP.NET API jwt (ролі, реєстрація) | [54_API_JWT_Roles](54_API_JWT_Roles) |
+| 17.10.2026 | ASP.NET API roles (пароль, email) | [55_API_Auth_Email](55_API_Auth_Email) |
+| 24.10.2026 | ASP.NET WEB API query (Quartz, день народження) | [56_API_Quartz_Birthday](56_API_Quartz_Birthday) |
 | 11.07.2026 | Вступ до Entity Framework Core | [01_EF_Intro](01_EF_Intro) |
 | 18.07.2026 | EF зв'язки | [02_EF_Relations](02_EF_Relations) |
 | 15.08.2026 | EF data loading / EF tracking | [03_EF_Loading](03_EF_Loading) |
